@@ -55,9 +55,10 @@ CodeAlpha_Portfolio/
 - **GitHub Pages** – Live static hosting and deployment
 
 ## Author
-Name: INAPAKUTHIKA SAI SRI VARSHITH
-GitHub: @ivarshith29-nani
 
-Thank you for visiting this repository
-├── resume.pdf
-└── README.md
+INAPAKUTHIKA SAI SRI VARSHITH
+
+GitHub: https://github.com/ivarshith29-nani
+
+⭐Thank you for visiting this repository
+
